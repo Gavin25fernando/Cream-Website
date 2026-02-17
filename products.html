@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Aura Skincare</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFCFB',
+                        gold: '#B8860B',
+                        charcoal: '#1C1C1C',
+                        'light-gold': '#F4E9D6',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="antialiased text-charcoal bg-cream">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-2xl tracking-widest font-semibold">AURA</a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-12 items-center">
+                    <a href="index.html"
+                        class="text-sm uppercase tracking-widest hover:text-gold transition-colors">Home</a>
+                    <a href="products.html"
+                        class="text-sm uppercase tracking-widest text-gold font-semibold transition-colors">Products</a>
+                    <a href="about.html"
+                        class="text-sm uppercase tracking-widest hover:text-gold transition-colors">Philosophy</a>
+                    <a href="contact.html"
+                        class="text-sm uppercase tracking-widest hover:text-gold transition-colors">Contact</a>
+                </div>
+                <!-- Icons -->
+                <div class="hidden md:flex items-center space-x-6">
+                    <button class="hover:text-gold transition-colors"><i data-feather="search"
+                            class="w-5 h-5"></i></button>
+                    <button class="hover:text-gold transition-colors relative">
+                        <i data-feather="shopping-bag" class="w-5 h-5"></i>
+                        <span
+                            class="absolute -top-1 -right-1 bg-gold text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-charcoal hover:text-gold focus:outline-none">
+                        <i data-feather="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream absolute w-full border-b border-gray-200">
+            <div class="px-4 pt-2 pb-6 space-y-4 text-center">
+                <a href="index.html" class="block py-2 text-sm uppercase tracking-widest hover:text-gold">Home</a>
+                <a href="products.html"
+                    class="block py-2 text-sm uppercase tracking-widest text-gold font-semibold">Products</a>
+                <a href="about.html" class="block py-2 text-sm uppercase tracking-widest hover:text-gold">Philosophy</a>
+                <a href="contact.html" class="block py-2 text-sm uppercase tracking-widest hover:text-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-40 pb-16 px-4 bg-light-gold/20 text-center">
+        <h1 class="text-4xl md:text-5xl font-serif mb-4 fade-in-up">The Collection</h1>
+        <p class="text-gray-500 font-light max-w-2xl mx-auto fade-in-up" style="transition-delay: 0.2s;">
+            Discover our curated range of minimalist skincare essentials, designed to nourish, protect, and revitalize
+            your natural glow.
+        </p>
+    </header>
+
+    <!-- Product Grid -->
+    <section class="py-16 px-4 bg-white">
+        <!-- Filter/Sort (Mockup) -->
+        <div class="max-w-7xl mx-auto mb-12 flex justify-between items-center border-b border-gray-200 pb-4">
+            <span class="text-sm text-gray-400">Showing 6 Products</span>
+            <div class="flex items-center space-x-4">
+                <span class="text-sm uppercase tracking-widest cursor-pointer hover:text-gold">Filter</span>
+                <span class="text-sm uppercase tracking-widest cursor-pointer hover:text-gold">Sort</span>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+
+            <!-- Generate Product Card Function -->
+            <!-- Product 1 -->
+            <div class="group cursor-pointer fade-in-up">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/day-cream.png" alt="Radiance Day Cream"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Radiance Day Cream</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Hydrate • Protect</p>
+                    <p class="text-charcoal font-medium">$85.00</p>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="group cursor-pointer fade-in-up" style="transition-delay: 0.1s;">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/night-serum.png" alt="Midnight Repair Serum"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gold text-white text-[10px] px-2 py-1 uppercase tracking-wider">New</span>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Midnight Repair Serum
+                    </h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Restore • Renew</p>
+                    <p class="text-charcoal font-medium">$110.00</p>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="group cursor-pointer fade-in-up" style="transition-delay: 0.2s;">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/cleanser.png" alt="Purifying Cleanser"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Purifying Cleanser</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Cleanse • Balance</p>
+                    <p class="text-charcoal font-medium">$45.00</p>
+                </div>
+            </div>
+
+            <!-- Product 4 (Duplicate Day Cream) -->
+            <div class="group cursor-pointer fade-in-up" style="transition-delay: 0.3s;">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/day-cream.png" alt="Hydrating Eye Cream"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Hydrating Eye Cream</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Brighten • Depuff</p>
+                    <p class="text-charcoal font-medium">$65.00</p>
+                </div>
+            </div>
+
+            <!-- Product 5 (Duplicate Serum) -->
+            <div class="group cursor-pointer fade-in-up" style="transition-delay: 0.4s;">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/night-serum.png" alt="Vitamin C Glow Drops"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Vitamin C Glow Drops
+                    </h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Radiance • Even Tone</p>
+                    <p class="text-charcoal font-medium">$95.00</p>
+                </div>
+            </div>
+
+            <!-- Product 6 (Duplicate Cleanser) -->
+            <div class="group cursor-pointer fade-in-up" style="transition-delay: 0.5s;">
+                <div class="relative overflow-hidden mb-6 bg-cream aspect-[3/4]">
+                    <img src="assets/images/cleanser.png" alt="Exfoliating Toner"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div
+                        class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
+                        <button
+                            class="bg-white text-charcoal px-6 py-3 uppercase text-xs tracking-widest hover:bg-charcoal hover:text-white transition-all transform translate-y-4 group-hover:translate-y-0 duration-300">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <h3 class="font-serif text-xl mb-1 group-hover:text-gold transition-colors">Exfoliating Toner</h3>
+                    <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Refine • Smooth</p>
+                    <p class="text-charcoal font-medium">$55.00</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-cream pt-16 pb-8 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div>
+                <a href="index.html" class="font-serif text-2xl tracking-widest font-semibold block mb-6">AURA</a>
+                <p class="text-sm text-gray-500 font-light leading-relaxed">
+                    Elevating skincare to an art form. Pure ingredients, potent results, and a touch of luxury in every
+                    drop.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-sm uppercase tracking-widest font-semibold mb-6">Shop</h4>
+                <ul class="space-y-3 text-sm text-gray-500 font-light">
+                    <li><a href="#" class="hover:text-gold transition-colors">All Products</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Best Sellers</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">New Arrivals</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Gift Sets</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm uppercase tracking-widest font-semibold mb-6">Support</h4>
+                <ul class="space-y-3 text-sm text-gray-500 font-light">
+                    <li><a href="#" class="hover:text-gold transition-colors">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">FAQ</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm uppercase tracking-widest font-semibold mb-6">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-feather="instagram"
+                            class="w-5 h-5"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-feather="facebook"
+                            class="w-5 h-5"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors"><i data-feather="twitter"
+                            class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">
+            <p>&copy; 2026 Aura Skincare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        feather.replace();
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
